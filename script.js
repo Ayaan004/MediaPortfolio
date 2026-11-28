@@ -216,45 +216,7 @@ const typeWriter = (element, text, speed = 100) => {
 //     }
 // });
 
-// Cursor effect (optional premium feature)
-const cursor = document.createElement('div');
-cursor.className = 'custom-cursor';
-cursor.style.cssText = `
-    width: 20px;
-    height: 20px;
-    border: 2px solid #dc143c;
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    transition: transform 0.2s ease;
-    display: none;
-`;
-document.body.appendChild(cursor);
-
-document.addEventListener('mousemove', (e) => {
-    cursor.style.display = 'block';
-    cursor.style.left = e.clientX - 10 + 'px';
-    cursor.style.top = e.clientY - 10 + 'px';
-});
-
-// Scale cursor on link hover
-document.querySelectorAll('a, button').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-        cursor.style.transform = 'scale(1.5)';
-        cursor.style.borderColor = '#fff';
-    });
-    
-    el.addEventListener('mouseleave', () => {
-        cursor.style.transform = 'scale(1)';
-        cursor.style.borderColor = '#dc143c';
-    });
-});
-
-// Hide custom cursor on mobile
-if (window.innerWidth < 768) {
-    cursor.style.display = 'none';
-}
+// Custom cursor removed as requested
 
 // Loading animation
 window.addEventListener('load', () => {
