@@ -1,0 +1,220 @@
+═══════════════════════════════════════════════════════════════
+   PORTFOLIO CUSTOMIZATION TEMPLATE
+   Fill this out first, then copy to index.html
+═══════════════════════════════════════════════════════════════
+
+📋 PERSONAL INFORMATION
+─────────────────────────────────────────────────────────────
+
+Full Name: Abdul Moiz Amir Siddiqui
+Professional Title: Media Science Graduate & Digital Creator
+
+Tagline/Description: 
+Passionate about visual storytelling, digital marketing, and creating 
+impactful content. With expertise in photography, video production, and 
+social media management, I transform ideas into engaging experiences.
+
+
+📧 CONTACT DETAILS
+─────────────────────────────────────────────────────────────
+
+Email: hello@abdulmoiz.com
+Website: www.abdulmoiz.com
+Phone: +92 333 1234 567
+Location: Karachi, Pakistan
+
+
+🌐 SOCIAL MEDIA LINKS
+─────────────────────────────────────────────────────────────
+
+LinkedIn: https://linkedin.com/in/yourprofile
+Instagram: https://instagram.com/yourhandle
+Behance: https://behance.net/yourprofile
+Twitter: https://twitter.com/yourhandle
+
+
+📊 STATISTICS (What to highlight)
+─────────────────────────────────────────────────────────────
+
+Stat 1: 3+ Years Experience
+Stat 2: 50+ Projects Completed
+Stat 3: 20+ Happy Clients
+
+
+🎓 EDUCATION
+─────────────────────────────────────────────────────────────
+
+University 1:
+- Name: Iqra University (Official)
+- Degree: Bachelor's degree - Mass Communication/Media Studies
+- Dates: Mar 2021 - Dec 2025
+
+University 2:
+- Name: Government National College Karachi
+- Degree: Pre-Engineering
+- Dates: Jun 2018 - Aug 2020
+
+
+💼 WORK EXPERIENCE
+─────────────────────────────────────────────────────────────
+
+Job 1:
+- Position: Event Photographer
+- Company: Freelance | Self-Employed
+- Type: Part-time
+- Duration: Jun 2024 - Nov 2025 (1 yr 6 mos)
+- Location: Karachi Division, Sindh, Pakistan (Hybrid)
+- Achievements:
+  * Captured high-quality photographs at events
+  * Utilized advanced lighting and composition techniques
+  * Managed post-production editing and delivery
+
+Job 2:
+- Position: Data Management Specialist
+- Company: IK Technologies USA
+- Type: Full-time
+- Duration: Jan 2020 - Apr 2021 (1 yr 4 mos)
+- Location: Karachi, Sindh, Pakistan (Remote)
+- Achievements:
+  * Managed and maintained large volumes of data
+  * Ensured data integrity and consistency
+  * Collaborated with teams to optimize workflows
+
+
+🛠️ TECHNICAL SKILLS (Add or remove as needed)
+─────────────────────────────────────────────────────────────
+
+□ Web Design
+□ UI/UX Design
+□ Figma
+□ Blender
+□ Adobe Creative Cloud
+□ Photography
+□ Video Editing
+□ Adobe Illustrator
+□ WordPress
+□ Adobe Premiere Pro
+□ After Effects
+□ Lightroom
+□ Photoshop
+□ Final Cut Pro
+□ Social Media Management
+
+
+🎨 PROJECTS (Fill out 3-6 projects)
+─────────────────────────────────────────────────────────────
+
+PROJECT 1:
+- Title: Event Photography
+- Category: Photography
+- Description: Professional event photography capturing high-quality 
+  moments using advanced lighting and composition techniques.
+- Tags: Photography, Event Coverage, Lighting
+- Image: project1.jpg
+
+PROJECT 2:
+- Title: Brand Campaign
+- Category: Video Production
+- Description: Conceptualized and produced engaging video content for 
+  brand awareness and digital marketing campaigns.
+- Tags: Video Direction, Editing, Marketing
+- Image: project2.jpg
+
+PROJECT 3:
+- Title: Social Media Strategy
+- Category: Digital Marketing
+- Description: Developed comprehensive social media strategies and 
+  created engaging content for multiple brand channels.
+- Tags: Social Media, Strategy, Content Creation
+- Image: project3.jpg
+
+PROJECT 4 (Optional):
+- Title: 
+- Category: 
+- Description: 
+- Tags: 
+- Image: 
+
+PROJECT 5 (Optional):
+- Title: 
+- Category: 
+- Description: 
+- Tags: 
+- Image: 
+
+PROJECT 6 (Optional):
+- Title: 
+- Category: 
+- Description: 
+- Tags: 
+- Image: 
+
+
+🎯 WORK PROCESS (Your methodology)
+─────────────────────────────────────────────────────────────
+
+Step 1: RESEARCH
+Description: Understanding goals, audience, and market to create 
+effective strategies.
+
+Step 2: DESIGN
+Description: Crafting wireframes and visual concepts that align with 
+brand identity.
+
+Step 3: DEVELOP
+Description: Bringing designs to life with professional production 
+techniques.
+
+Step 4: DEPLOY
+Description: Launching campaigns and ensuring seamless delivery across 
+platforms.
+
+Step 5: DELIVER
+Description: Final optimization and ensuring client satisfaction with 
+results.
+
+
+💭 FAVORITE QUOTE
+─────────────────────────────────────────────────────────────
+
+Quote: "Good design is obvious. Great design is transparent."
+Author: Joe Sparano
+
+
+🎨 COLOR CUSTOMIZATION (Optional)
+─────────────────────────────────────────────────────────────
+
+Current colors (edit in styles.css if you want to change):
+
+Primary Color (Red accent): #dc143c
+Secondary Color (Dark red): #8b0000
+Dark Background: #0a0a0a
+Darker Background: #000000
+Light Text: #ffffff
+Gray Text: #999999
+
+Alternative color schemes you could try:
+- Blue Theme: #1e90ff (primary)
+- Green Theme: #00ff7f (primary)
+- Purple Theme: #9370db (primary)
+- Orange Theme: #ff6347 (primary)
+
+
+═══════════════════════════════════════════════════════════════
+   NOTES & REMINDERS
+═══════════════════════════════════════════════════════════════
+
+□ Update all placeholder text with your real information
+□ Add your professional photo to images/profile.jpg
+□ Add project images to images/ folder
+□ Test contact form functionality
+□ Check mobile responsiveness
+□ Update meta tags for SEO
+□ Test all links before publishing
+□ Compress all images before uploading
+□ Set up Google Analytics (optional)
+□ Create favicon (optional)
+
+═══════════════════════════════════════════════════════════════
+
+After filling this out, use it as reference when editing index.html!

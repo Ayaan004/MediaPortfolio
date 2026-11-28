@@ -1,0 +1,24 @@
+{
+  "name": "media-science-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Media Science graduates and digital creators",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open index.html in your browser or use Live Server extension in VS Code'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "portfolio",
+    "media-science",
+    "photography",
+    "video-production",
+    "digital-marketing",
+    "web-design"
+  ],
+  "author": "Abdul Moiz Amir Siddiqui",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio.git"
+  }
+}
